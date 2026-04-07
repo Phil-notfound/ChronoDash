@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>ChronoDash</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="ui">
+			<div id="levelDisplay">LEVEL 01</div>
+			<div id="energyContainer">
+				<div id="energyBar"></div>
+			</div>
+			<div id="instruction">WAITING FOR SYSTEM START...</div>
+		</div>
+		<canvas id="gameCanvas" width="800" height="400" aria-label="ChronoDash game canvas"></canvas>
+
+		<!-- Main script (deferred so DOM elements exist when the script runs) -->
+		<script src="javascript.js" defer></script>
+	</body>
+</html>
